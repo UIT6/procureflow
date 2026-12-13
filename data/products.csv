@@ -1,0 +1,8 @@
+internal_ref,name,category,uom,cost_eur,sales_price_eur,preferred_vendor,reorder_min,reorder_max
+BEV-001,Sparkling Water 500ml (case of 24),Beverages,Units,9.60,18.00,Liffey Beverages Ltd,20,80
+BEV-002,Orange Juice 1L (case of 12),Beverages,Units,14.40,26.00,Liffey Beverages Ltd,10,40
+SNK-001,Sea Salt Crisps 40g (box of 36),Snacks,Units,16.20,30.00,Shannon Snacks Wholesale,15,60
+SNK-002,Dark Chocolate Bar 50g (box of 24),Snacks,Units,19.20,34.00,Shannon Snacks Wholesale,10,40
+PKG-001,Paper Carrier Bag Medium (pack of 250),Packaging,Units,32.50,0.00,Atlantic Packaging Co,4,12
+PKG-002,Compostable Cup 12oz (pack of 500),Packaging,Units,41.00,0.00,Atlantic Packaging Co,3,10
+CLN-001,Surface Sanitiser 5L,Cleaning,Units,12.80,0.00,Midlands Cleaning Supplies,6,20

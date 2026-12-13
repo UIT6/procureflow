@@ -1,0 +1,5 @@
+name,email,city,country,payment_terms,lead_time_days
+Liffey Beverages Ltd,orders@liffeybev.example,Dublin,Ireland,30 Days,3
+Shannon Snacks Wholesale,sales@shannonsnacks.example,Limerick,Ireland,30 Days,5
+Atlantic Packaging Co,ap@atlanticpack.example,Galway,Ireland,45 Days,7
+Midlands Cleaning Supplies,orders@midclean.example,Athlone,Ireland,15 Days,4
